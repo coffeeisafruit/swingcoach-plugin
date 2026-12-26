@@ -1,0 +1,16 @@
+{
+  "name": "swingcoach",
+  "description": "SwingCoach for Claude: your measured golf swing results and next practice step in a conversation.",
+  "owner": {
+    "name": "Joe",
+    "email": "joe@tepe.consulting",
+    "url": "https://tepeconsulting.com"
+  },
+  "plugins": [
+    {
+      "name": "swingcoach",
+      "source": "./",
+      "description": "Ask about your golf swing in a conversation. SwingCoach measures your swing video and writes the tip."
+    }
+  ]
+}

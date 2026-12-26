@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "swingcoach": {
+      "type": "http",
+      "url": "https://swingcoach-test-xc545.ondigitalocean.app/mcp"
+    }
+  }
+}
