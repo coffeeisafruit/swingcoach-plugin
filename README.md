@@ -4,8 +4,6 @@ Ask about your golf swing in a conversation with Claude. SwingCoach measures you
 
 SwingCoach does the measuring. The skills tell Claude not to add a swing opinion of its own, and to say so when SwingCoach could not measure something.
 
-The one exception is `measure-my-swing`. If you attach a face-on swing video in the chat, Claude runs one fixed script on it in its own sandbox, with the same pose model and definitions as SwingCoach, and shows your stance width and hip turn at the top, labelled "measured in Claude, not by SwingCoach". It gives no tip or verdict. For SwingCoach's own analysis, upload the swing in SwingCoach.
-
 ## Skills
 
 | Skill | What it does | Try asking |
@@ -13,7 +11,6 @@ The one exception is `measure-my-swing`. If you attach a face-on swing video in 
 | `review-my-swing` | Shows your latest swing: what was measured, what was not measured, and the tip | "Review my latest swing" |
 | `what-to-practise` | Gives you the one next step to practise, with its drill, and your coach's latest note if you have a coach | "What should I practise today?" |
 | `send-a-swing` | Gives you the address to film or upload a swing in SwingCoach, and checks whether the analysis is ready when you ask | "I want to send in a new swing" |
-| `measure-my-swing` | Measures a face-on swing video you attach in the chat, in Claude: view, stance width and hip turn at the top. No tip. Needs Claude to be able to run code and install the pose model | "Measure this swing" (with a video attached) |
 
 ## Connect
 
@@ -34,7 +31,7 @@ The connection goes to SwingCoach at `swingcoach-test-xc545.ondigitalocean.app`.
 
 The connection only reads. It cannot change your swings, notes or settings. SwingCoach never sends Claude the answers you gave it about your body, or the flags, focus areas and routines it built from them. A note from your coach is passed on as your coach wrote it. Questions about your body belong in the SwingCoach app. Anything you type into the chat yourself goes to Claude, not to SwingCoach.
 
-The plugin itself is text files and one measuring script, and stores nothing. The script downloads MediaPipe's pose model from Google the first time it runs. SwingCoach keeps a record that you connected Claude, so you can see the connection and end it. For each request, SwingCoach records which tool was called, for which account, when, and from which assistant, and keeps that record until the account is deleted. It does not store your conversation or the text of your requests. What SwingCoach returns becomes part of your conversation with Claude.
+The plugin itself is text files and stores nothing. SwingCoach keeps a record that you connected Claude, so you can see the connection and end it. For each request, SwingCoach records which tool was called, for which account, when, and from which assistant, and keeps that record until the account is deleted. It does not store your conversation or the text of your requests. What SwingCoach returns becomes part of your conversation with Claude.
 
 ## Disconnect
 

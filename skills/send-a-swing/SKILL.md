@@ -1,6 +1,6 @@
 ---
 name: send-a-swing
-description: Help the golfer add a new swing video to SwingCoach and check whether its analysis is ready. Use when the golfer wants to film, record, upload or send in a swing to SwingCoach, or asks whether a swing they sent has been analysed yet. To show a finished result, use review-my-swing. If the golfer has attached a swing video in this chat and wants it checked or measured here, use measure-my-swing.
+description: Help the golfer add a new swing video to SwingCoach and check whether its analysis is ready. Use when the golfer wants to film, record, upload or send in a swing, tries to attach a swing video in the chat, or asks whether a swing they sent has been analysed yet. To show a finished result, use review-my-swing.
 ---
 
 # Send a swing

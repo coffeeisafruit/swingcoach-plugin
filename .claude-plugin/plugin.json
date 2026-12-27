@@ -1,7 +1,7 @@
 {
   "name": "swingcoach",
   "displayName": "SwingCoach",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Ask about your golf swing in a conversation. SwingCoach measures your swing video and writes the tip. Claude fetches your latest result, your next practice step and your coach's notes, and is told to pass them on as SwingCoach wrote them.",
   "author": {
     "name": "Joe",
