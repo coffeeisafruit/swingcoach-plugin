@@ -10,5 +10,16 @@
   },
   "homepage": "https://swingcoach-test-xc545.ondigitalocean.app/help/assistants/",
   "license": "MIT",
-  "privacyPolicyUrl": "https://swingcoach-test-xc545.ondigitalocean.app/legal/privacy/"
+  "privacyPolicyUrl": "https://swingcoach-test-xc545.ondigitalocean.app/legal/privacy/",
+  "repository": "https://github.com/coffeeisafruit/swingcoach-plugin",
+  "supportUrl": "https://swingcoach-test-xc545.ondigitalocean.app/support/",
+  "documentationUrl": "https://swingcoach-test-xc545.ondigitalocean.app/help/assistants/",
+  "termsOfServiceUrl": "https://swingcoach-test-xc545.ondigitalocean.app/legal/terms/",
+  "keywords": [
+    "golf",
+    "swing",
+    "practice",
+    "coaching",
+    "sports"
+  ]
 }
